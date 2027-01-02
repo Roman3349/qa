@@ -1,4 +1,5 @@
-# Ruleset 8.5\n
+# Ruleset 8.5
+
 
 The Contributte standard contains 185 sniffs
 
