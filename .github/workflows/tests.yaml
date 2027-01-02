@@ -12,37 +12,37 @@ on:
 jobs:
   test86:
     name: "PHP 8.6"
-    uses: contributte/.github/.github/workflows/nette-tester.yml@v1
+    uses: contributte/.github/.github/workflows/nette-tester.yml@master
     with:
       php: "8.6"
 
   test85:
     name: "PHP 8.5"
-    uses: contributte/.github/.github/workflows/nette-tester.yml@v1
+    uses: contributte/.github/.github/workflows/nette-tester.yml@master
     with:
       php: "8.5"
 
   test84:
     name: "PHP 8.4"
-    uses: contributte/.github/.github/workflows/nette-tester.yml@v1
+    uses: contributte/.github/.github/workflows/nette-tester.yml@master
     with:
       php: "8.4"
 
   test83:
     name: "PHP 8.3"
-    uses: contributte/.github/.github/workflows/nette-tester.yml@v1
+    uses: contributte/.github/.github/workflows/nette-tester.yml@master
     with:
       php: "8.3"
 
   test82:
     name: "PHP 8.2"
-    uses: contributte/.github/.github/workflows/nette-tester.yml@v1
+    uses: contributte/.github/.github/workflows/nette-tester.yml@master
     with:
       php: "8.2"
 
   testlower:
     name: "Lowest dependencies"
-    uses: contributte/.github/.github/workflows/nette-tester.yml@v1
+    uses: contributte/.github/.github/workflows/nette-tester.yml@master
     with:
       php: "8.2"
       composer: "composer update --no-interaction --no-progress --prefer-dist --prefer-stable --prefer-lowest"
@@ -52,7 +52,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: "Setup PHP"
         uses: shivammathur/setup-php@v2
@@ -73,13 +73,13 @@ jobs:
         run: php .dev/sniff-coverage-matrix.php
 
       - name: "Upload ruleset diff report"
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ruleset-diff-report
           path: .reports/ruleset-diff.md
 
       - name: "Upload sniff coverage matrix"
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sniff-coverage-matrix
           path: |
