@@ -31,7 +31,8 @@ Take a look at our template repository [contributte/bare](https://github.com/con
   <arg name="parallel" value="16"/>
 
   <!-- Rulesets -->
-  <rule ref="./vendor/contributte/qa/ruleset-8.5.xml"/>
+  <rule ref="./vendor/contributte/qa/ruleset-8.6.xml"/>
+  <!-- <rule ref="./vendor/contributte/qa/ruleset-8.5.xml"/> -->
   <!-- <rule ref="./vendor/contributte/qa/ruleset-8.4.xml"/> -->
   <!-- <rule ref="./vendor/contributte/qa/ruleset-next.xml"/> -->
 

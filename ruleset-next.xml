@@ -4,7 +4,7 @@
 
 	<!-- ################################################################### -->
 
-	<config name="php_version" value="80600"/>
+	<config name="php_version" value="80700"/>
 
 	<rule ref="./ruleset.xml"/>
 
