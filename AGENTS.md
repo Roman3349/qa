@@ -24,7 +24,7 @@ php bin/snapshots --set=8.4        # Generate only specific set
 php bin/snapshots --sniffs         # Generate only sniff snapshots
 
 # Regenerate ruleset documentation
-make docs-rulesets
+make docs
 
 # Test code against a ruleset
 vendor/bin/phpcs --standard=ruleset-8.4.xml path/to/code
